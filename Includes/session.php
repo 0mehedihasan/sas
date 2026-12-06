@@ -8,6 +8,7 @@ if (!isset($_SESSION['userId'])) {
     echo "<script type=\"text/javascript\">
     window.location = (\"../index.php\");
     </script>";
+    exit;
 }
 
 // Uncomment to enforce session expiry after 30 minutes
